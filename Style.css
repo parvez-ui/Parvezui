@@ -1,0 +1,545 @@
+/* বেসিক স্টাইল ও ডার্ক থিম */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #050b08;
+    color: #e2e8f0;
+    line-height: 1.6;
+    padding: 20px;
+    animation: fadeInBody 1s ease-in-out;
+}
+
+@keyframes fadeInBody {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.container {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+/* হেডার অ্যানিমেশন ও স্টাইল */
+header {
+    padding: 30px 0;
+    border-bottom: 1px solid #162e24;
+    text-align: center;
+    animation: slideDown 0.8s ease;
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.profile-img img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 4px solid #10b981;
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.4);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.profile-img img:hover {
+    transform: scale(1.08) rotate(2deg);
+    box-shadow: 0 0 30px rgba(16, 185, 129, 0.8);
+}
+
+h1 {
+    font-size: 34px;
+    color: #ffffff;
+    margin-bottom: 8px;
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 10px rgba(16, 185, 129, 0.3);
+}
+
+.tagline {
+    color: #10b981;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    animation: pulseGlow 2s infinite alternate;
+}
+
+@keyframes pulseGlow {
+    from { text-shadow: 0 0 5px rgba(16, 185, 129, 0.2); }
+    to { text-shadow: 0 0 15px rgba(16, 185, 129, 0.7); }
+}
+
+.bio-short {
+    color: #cbd5e1;
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+
+/* সেকশন ও কার্ড অ্যানিমেশন */
+section {
+    margin-top: 35px;
+    animation: fadeInUp 0.8s ease;
+}
+
+@keyframes fadeInUp {
+    from { transform: translateY(20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+h2 {
+    font-size: 22px;
+    color: #ffffff;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Poppins', sans-serif;
+    border-left: 4px solid #10b981;
+    padding-left: 10px;
+}
+
+h2 span.dollar {
+    color: #10b981;
+}
+
+.card {
+    background-color: #0e1a15;
+    border: 1px solid #193026;
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #10b981;
+    box-shadow: 0 8px 25px rgba(16, 185, 129, 0.2);
+}
+
+/* সাবজেক্ট এবং গ্রেড ডিজাইন */
+.subject-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 14px;
+    background-color: #13241d;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    font-size: 14px;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.subject-row:hover {
+    background-color: #1b382d;
+    transform: scale(1.01);
+}
+
+/* দক্ষতা (Skills) ব্যাজ অ্যানিমেশন */
+.skill-badge {
+    display: inline-block;
+    background-color: #11261e;
+    color: #10b981;
+    border: 1px solid #1e4234;
+    padding: 8px 16px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 600;
+    margin: 5px;
+    transition: all 0.3s ease;
+}
+
+.skill-badge:hover {
+    background-color: #10b981;
+    color: #050b08;
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 5px 15px rgba(16, 185, 129, 0.4);
+}
+
+/* যোগাযোগ এবং সোশ্যাল মিডিয়া গ্রিড */
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+}
+
+.c-link {
+    color: #10b981;
+    text-decoration: none;
+    padding: 12px;
+    border: 1px solid #10b981;
+    border-radius: 8px;
+    text-align: center;
+    transition: all 0.3s ease;
+    font-weight: 600;
+    background: rgba(16, 185, 129, 0.05);
+}
+
+.c-link:hover {
+    background: #10b981;
+    color: #050b08;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(16, 185, 129, 0.4);
+}
+
+footer {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #162e24;
+    text-align: center;
+    color: #64748b;
+    font-size: 14px;
+}
+
+
+
+    50% { border-color: #10b981; }
+}
+
+/* কার্ডগুলোতে আরও প্রিমিয়াম শ্যাডো ও গ্লো */
+.card {
+    position: relative;
+    overflow: hidden;
+}
+
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(16, 185, 129, 0.05), transparent);
+    transition: 0.5s;
+}
+
+.card:hover::before {
+    left: 100%;
+}
+
+/* ফ্লোটিং হেডার এফেক্ট */
+header {
+    position: relative;
+}
+
+
+/* --- রেসপন্সিভ ডিজাইন (সকল ডিভাইসের জন্য) --- */
+
+@media (max-width: 768px) {
+    body {
+        padding: 12px;
+    }
+
+    .container {
+        max-width: 100%;
+        padding: 0 5px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .tagline {
+        font-size: 15px;
+        white-space: normal; /* মোবাইলে ভেঙে নিচে নেমে আসবে যাতে স্ক্রিন না কাটে */
+        animation: none; /* মোবাইলে টাইপিং বিঘ্ন এড়াতে */
+        border-right: none;
+    }
+
+    .profile-img img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    .contact-grid {
+        grid-template-columns: repeat(2, 1fr); /* মোবাইলে ২ কলামে দেখাবে */
+        gap: 8px;
+    }
+
+    .subject-row {
+        font-size: 13px;
+        padding: 8px 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 22px;
+    }
+
+    .tagline {
+        font-size: 14px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr; /* একদম ছোট স্ক্রিনে ১ কলাম */
+    }
+}
+
+
+/* কিলার টাইপিং ও কুল অ্যানিমেশন ইফেক্ট */
+.tagline {
+    display: inline-block;
+    color: #10b981;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    border-right: 3px solid #10b981;
+    white-space: nowrap;
+    overflow: hidden;
+    animation: typing 4s steps(35, end) infinite alternate, blink-caret 0.75s step-end infinite;
+}
+
+@keyframes typing {
+    0% { width: 0; }
+    70% { width: 100%; }
+    90% { width: 100%; }
+    100% { width: 0; }
+}
+
+@keyframes blink-caret {
+    from, to { border-color: transparent; }
+    50% { border-color: #10b981; }
+}
+
+/* মোবাইলের জন্য টাইপিং ঠিক রাখা */
+@media (max-width: 768px) {
+    .tagline {
+        font-size: 14px;
+        white-space: nowrap;
+        animation: typing 4s steps(30, end) infinite alternate, blink-caret 0.75s step-end infinite;
+    }
+}
+
+
+/* কন্টাক্ট ব্লক স্টাইল ও অ্যানিমেশন */
+.contact-block-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-block-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #13241d;
+    border: 1px solid #193026;
+    padding: 14px 18px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #e2e8f0;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.contact-block-item::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 4px;
+    background: #10b981;
+    transition: width 0.3s ease;
+}
+
+.contact-block-item:hover {
+    background: #1b382d;
+    border-color: #10b981;
+    transform: translateX(6px);
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.25);
+    color: #ffffff;
+}
+
+.contact-block-item:hover::before {
+    width: 100%;
+    opacity: 0.15;
+}
+
+.block-title {
+    font-weight: 600;
+    font-size: 15px;
+    color: #ffffff;
+}
+
+.block-value {
+    color: #10b981;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+
+
+}
+
+
+/* যোগাযোগ অপশনের জন্য বাম ও ডান পাশে পাশাপাশি ২টি করে ব্লক লেআউট */
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.c-link {
+    display: block;
+    background: #11261e;
+    color: #10b981;
+    border: 1px solid #1e4234;
+    padding: 14px;
+    border-radius: 10px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.c-link:hover {
+    background: #10b981;
+    color: #050b08;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(16, 185, 129, 0.4);
+}
+
+@media (max-width: 480px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* --- যোগাযোগ সেকশন: বামে ৩টি, ডানে ৩টি (মোট ৬টি) ব্লক এবং গোল্ডেন/গ্লোয়িং ইফেক্ট --- */
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* এক লাইনে ৩টি করে (বামে ৩, ডানে ৩) */
+    gap: 15px;
+}
+
+.c-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #0e1a15, #13241d);
+    color: #10b981;
+    border: 1px solid #1e4234;
+    padding: 16px 12px;
+    border-radius: 12px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* গোল্ডেন ও গ্লোয়িং হোভার ইফেক্ট */
+.c-link::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 215, 0, 0.2), transparent);
+    transition: 0.5s;
+}
+
+.c-link:hover::before {
+    left: 100%;
+}
+
+.c-link:hover {
+    background: linear-gradient(135deg, #10b981, #059669);
+    color: #050b08;
+    border-color: #ffd700;
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 8px 25px rgba(255, 215, 0, 0.4), 0 0 20px rgba(16, 185, 129, 0.6);
+}
+
+/* মোবাইল বা ট্যাবের জন্য রেসপন্সিভ */
+@media (max-width: 768px) {
+    .contact-grid {
+        grid-template-columns: repeat(2, 1fr); /* ট্যাবে ২টি করে */
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-grid {
+        grid-template-columns: 1fr; /* ছোট মোবাইলে ১টি করে */
+    }
+}
+
+
+/* --- যোগাযোগ সেকশন: সুনির্দিষ্টভাবে বামে ৩টি, ডানে ৩টি লেআউট --- */
+.contact-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 15px !important;
+    width: 100% !important;
+}
+
+.c-link {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #0e1a15, #13241d);
+    color: #10b981;
+    border: 1px solid #1e4234;
+    padding: 16px 10px;
+    border-radius: 12px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.c-link::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 215, 0, 0.25), transparent);
+    transition: 0.5s;
+}
+
+.c-link:hover::before {
+    left: 100%;
+}
+
+.c-link:hover {
+    background: linear-gradient(135deg, #10b981, #059669);
+    color: #050b08;
+    border-color: #ffd700;
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 8px 25px rgba(255, 215, 0, 0.4), 0 0 20px rgba(16, 185, 129, 0.6);
+}
+
+/* স্ক্রিন ছোট হলে ২ কলাম */
+@media (max-width: 768px) {
+    .contact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-grid {
+        grid-template-columns: 1fr !important;
+    }
+}
